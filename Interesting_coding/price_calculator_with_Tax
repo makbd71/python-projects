@@ -1,1 +1,15 @@
+def calculate_total(prices):
+    # Helper function to apply tax to a single price
+    def apply_tax(price):
+        tax_rate = 0.07
+        return price + price * tax_rate
 
+    # Initialize total accumulator
+    total = 0
+    for price in prices:
+        total += apply_tax(price)
+    return total
+
+items = [10.00, 20.00, 5.00]
+total_price = calculate_total(items)
+print(f"Total with tax: ${total_price:.2f}")
