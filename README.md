@@ -2,7 +2,7 @@
 
 This is where I practice my Python coding. Each folder is a small program I wrote while learning.
 
-Most of these problems come from my own imagination. Building my own problems helps me understand Python better.
+Most projects here are problems I made up myself, plus some exercises from the 100 Days of Python course. Creating my own problems helps me understand Python more deeply.
 
 - Make up a problem by myself
 - Then write the code to solve it
