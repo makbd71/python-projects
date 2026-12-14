@@ -47,5 +47,4 @@ while continue_game and attempt < max_attempts:
     print(f"Attempts used: {attempt}")
 
 if attempt == max_attempts and continue_game:
-    print(f"Game over! Thif attempt == max_attempts and continue_game:
-    print(f"Game over! The number was {number_guessed}.
+    print(f"Game over! The number was {number_guessed}.")
