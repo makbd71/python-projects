@@ -1,3 +1,4 @@
+# Organized by Claude😀
 # Coffee Machine: OOP Version
 
 This coffee machine is built with Object-Oriented Programming (OOP). Each part of the machine is its own class. The version in the `coffee_machine` folder does the same job with functions and dictionaries.
@@ -41,4 +42,4 @@ Type `espresso`, `latte` or `cappuccino` to order, `report` to see what is left,
 ## Known Limits
 
 - Leaving a coin amount blank, or typing letters, stops the program with an error.
-- There is no way to refill the machine.
+- There is no way to refill the machine..
