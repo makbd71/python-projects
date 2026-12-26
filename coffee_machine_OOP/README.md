@@ -1,6 +1,6 @@
 # Coffee Machine: OOP Version
 
-This coffee machine is built with Object-Oriented Programming (OOP). Each part of the machine is its own class. The version in the folder above does the same job with functions and dictionaries.
+This coffee machine is built with Object-Oriented Programming (OOP). Each part of the machine is its own class. The version in the `coffee_machine` folder does the same job with functions and dictionaries.
 
 One difference: if you do not pay enough here, the machine refunds your money. The other version asks you to pay the rest.
 
