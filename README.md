@@ -4,8 +4,8 @@ This is where I practice my Python coding. Each folder is a small program I wrot
 
 Most projects here are problems I made up myself, plus some exercises from the 100 Days of Python course. Creating my own problems helps me understand Python more deeply.
 
-- Make up a problem by myself
-- Then write the code to solve it
+- Make up a problem by myself.
+- Then write the code to solve it.
 
 ## Projects
 
