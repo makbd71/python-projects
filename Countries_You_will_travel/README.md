@@ -55,4 +55,6 @@ The game matches the code, not the country name. That is why Cambodia shows up f
 
 - Pick only a few random countries, so the trip feels like a real prediction
 - Fix the count, which is one too high because the list starts with `"\n"`
-- Show a message when the name is left empty, so the game does not crash
+- Show a message when the name is left empty, so the game does not crash.
+
+Thanks!
