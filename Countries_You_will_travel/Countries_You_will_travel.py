@@ -14,7 +14,3 @@ for i in name:
             name_countries.append(row.Name)
 
 print(f"As per you name there {len(name_countries)} countries, those are: {name_countries}")
-
-
-
-
